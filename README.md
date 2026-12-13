@@ -2,7 +2,7 @@
 
 蓼科の森に建つ桐陰寮を、夏と冬の二つのBlenderシーンにしました。上空から赤い屋根を探し、地上に降りて玄関の庇や食堂の窓を見比べられます。
 
-**モデルの配布準備中です。** 夏版・冬版のBlenderファイルは再配布条件の確認後にGitHub Releasesへ掲載する予定です。
+**[夏版をダウンロード（555 MB）](https://github.com/ryoutoukai/tateshina/releases/download/v1.0.0/Toin_Summer_v019.blend)**　・　**[冬版をダウンロード（624 MB）](https://github.com/ryoutoukai/tateshina/releases/download/v1.0.0/Toin_Winter_v020.blend)**
 
 | 視点 | 夏 | 冬 |
 |---|---|---|
@@ -13,7 +13,7 @@
 
 ## Blenderで同じ景色を見る
 
-1. [Releases](https://github.com/ryoutoukai/tateshina/releases) の Assets から、公開後に好きな季節の .blend を開きます。画像は内蔵済みです。GitHubのソースコードZIPにはモデルは含まれません。
+1. [Releases](https://github.com/ryoutoukai/tateshina/releases) の Assets から好きな季節の .blend を開きます。画像は内蔵済みです。GitHubのソースコードZIPにはモデルは含まれません。
 2. Blender 4.5 LTSでテンキーの 0 を押してカメラビューに切り替えます。タイムラインの現在フレームに **145** または **325** を入力すると、上の比較と同じ視点になります。
 3. 光や影まで確認するには F12 でレンダリングします。制作時はCyclesとAgXを使用しました。OptiXを使えない環境では、レンダープロパティでデバイスをCPUに切り替えられます。
 
